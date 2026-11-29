@@ -2,6 +2,8 @@
 sidebar_position: 6
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 # Encoding Text
 
 Before our model can translate Akkadian into English, it must first convert text into numbers. This process is called **encoding**. Computers can’t directly understand words, so numerical representation helps them recognize patterns and relationships in language.
@@ -31,6 +33,8 @@ The model might predict ‘party’ as the word in the blank using the surroundi
 Example: Given ‘party’ in ‘They planned a surprise party for their friend,’ the model learns to predict surrounding words such as ‘surprise’ and ‘for’
 
 Both methods help computers learn relationships between words through repeated practice.
+
+<img src={useBaseUrl('/img/word2vec_encoding_example.webp')} style={{ width: 500 }} alt="Word2Vec Diagram" />
 
 ## 3\.  Akkadian Model
 

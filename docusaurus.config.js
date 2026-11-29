@@ -96,8 +96,8 @@ const config = {
             sidebarId: 'tutorialSidebar',
             position: 'left',
             label: 'Tutorial (to get rid of)',
-          },
-          {to: '/blog', label: 'Blog (to get rid of?)', position: 'left'},*/
+          },*/
+          {to: '/blog', label: 'Blog', position: 'right'},
           {
             href: 'https://github.com/soph-xy/Akkadian_Documentation_Repo2026',
             label: 'GitHub',
@@ -126,8 +126,8 @@ const config = {
             title: 'Contact Us',
             items: [
               {
-                label: 'Email (currently set to my email)',
-                href: 'mailto:soph.xy.li@gmail.com',
+                label: 'Email',
+                href: 'mailto:targumannu.ai@gmail.com',
               },
             ],
           },

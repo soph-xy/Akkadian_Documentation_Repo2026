@@ -62,6 +62,8 @@ Akkadian is a low resource language, so translated datasets that are readily ava
 
 **ByT5**, the model from which we built our Akkadian-to-English model, is already trained on many languages; it was trained on mC4, a large collection of text spanning 102 languages. It was trained without any supervised training, meaning it learned to recognize general patterns of language but was never taught to translate. We trained it on the datasets we gathered, including both real and synthetic examples, so that it became familiar with Akkadian-to-English translation. Examples are individual Akkadian-to-English pairs in the datasets.
 
+<img src={useBaseUrl('/img/texttotext_example.webp')} style={{ width: 400 }} alt="Neural Network Example" />
+
 #### Definitions:
 1. **Pre-training**: The first large round of training a model gets on lots of text. A model is first pre-trained on a data-rich task and then fine-tuned on a specific task. Depending on the number of parameters, pre-training can be extremely costly. For our case, training a model from scratch is unfeasible due to the cost barrier. 
 2. **ByT5**: A tokenizer-free transformer that works on the byte-level.

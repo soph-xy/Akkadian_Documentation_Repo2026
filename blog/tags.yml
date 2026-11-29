@@ -1,7 +1,7 @@
-facebook:
-  label: Facebook
-  permalink: /facebook
-  description: Facebook tag description
+ML:
+  label: Machine Learning
+  permalink: /machine-learning
+  description: Machine Learning tag desc
 
 hello:
   label: Hello

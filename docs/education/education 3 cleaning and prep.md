@@ -114,19 +114,11 @@ Our model, **ByT5**, reads text as raw bytes instead of tokens, so no tokenizing
 ## Sources
 
 1.  Our project code
-    
 2.  Kaggle, "mtm24-akkadian-transliteration" dataset: https://www.kaggle.com/datasets/manwithacat/mtm24-akkadian-transliteration/data 
-    
 3.  Hugging Face, "phucthaiv02/akkadian-translation" dataset: https://huggingface.co/datasets/phucthaiv02/akkadian-translation 
-    
 4.  Akkademia (atae\_translated\_detokenized.txt): https://github.com/gaigutherz/Akkademia 
-    
 5.  Zenodo record: https://zenodo.org/records/17220688 
-    
 6.  Unicode Standard Annex #15, "Unicode Normalization Forms": https://unicode.org/reports/tr15/ 
-    
-7.  Xue, L., et al. (2022). "ByT5: Towards a Token-Free Future with Pre-Trained Byte-to-Byte Models." _Transactions of the Association for Computational Linguistics_. [https://arxiv.org/abs/2105.13626](https://arxiv.org/abs/2105.13626)
-    
-8.  all-MiniLM-L6-v2 model, Sentence Transformers, Hugging Face: [https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
-    
+7.  Xue, L., et al. (2022). "ByT5: Towards a Token-Free Future with Pre-Trained Byte-to-Byte Models." _Transactions of the Association for Computational Linguistics_. https://arxiv.org/abs/2105.13626
+8.  all-MiniLM-L6-v2 model, Sentence Transformers, Hugging Face: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2    
 9.  Reimers, N., & Gurevych, I. (2019). "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks." _EMNLP 2019_. https://arxiv.org/abs/1908.10084

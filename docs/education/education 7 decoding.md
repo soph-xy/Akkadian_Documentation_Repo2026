@@ -1,6 +1,8 @@
 ---
-sidebar_position: 8
+sidebar_position: 7
 ---
+
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Decoding Text
 
@@ -46,18 +48,15 @@ The model will continue to generate the next possible translations from both: 
 
 They will each receive new scores, compared, and the strongest candidates are kept again. This process will repeat until the model reaches the end of the translation. Allowing several possibilities to be kept will produce better outcomes. 
 
+<img src={useBaseUrl('/img/beam_search_example.webp')} style={{ width: 500 }} alt="Beam Search Diagram" />
+
 ## Definitions
 
 1.  **Decoding**: The process of converting a model’s predictions into an output
-    
 2.  **Greedy decoding**: A decoding method that keeps the most likely output each step
-    
 3.  **Beam search**: A decoding method that keeps multiple likely outputs
-    
 4.  **Beam width**: The number of possible sequences that beam search keeps each step
-    
 5.  **Sequence score**: The value that represents how likely it would be as a possible output
-    
 
 ## Sources
 - https://huggingface.co/docs/transformers/generation_strategies
