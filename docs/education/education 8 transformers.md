@@ -26,7 +26,7 @@ We will provide a _very_ high-level overview of what transformers are (you can r
 
 <img src={useBaseUrl('img/transformer_diagram.png')} style={{ width: 600 }} alt="Transformer Diagram"/>
 
-A transformer consists of an encoder (left) and a decoder (right). (You can read about encoders and decoders [here](education%206%20encoding) and [here](education%208%20decoding).) The encoder and decoder are made of sub-layers (Multi-Head Attention, Feed Forward) that form a **layer** (gray box), and the “```Nx```” on the sides means “repeat N times.”
+A transformer consists of an encoder (left) and a decoder (right). (You can read about encoders and decoders [here](education%206%20encoding) and [here](education%207%20decoding).) The encoder and decoder are made of sub-layers (Multi-Head Attention, Feed Forward) that form a **layer** (gray box), and the “```Nx```” on the sides means “repeat N times.”
 
 ## 2\.  Embedding and Positional Encoding
     
