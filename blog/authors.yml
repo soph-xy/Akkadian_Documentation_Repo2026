@@ -34,6 +34,18 @@ vzhang:
     github: vvivi012
     # newsletter: https://www.greatfrontend.com
 
+jjung:
+  name: Jean Jung
+  title: title !
+  url: https://github.com/jean01822
+  image_url: https://github.com/jean01822.png
+  page: true
+  socials:
+    # x: yangshunz
+    # linkedin: yangshun
+    github: jean01822
+    # newsletter: https://www.greatfrontend.com
+
 # slorber:
 #   name: Sébastien Lorber
 #   title: Docusaurus maintainer

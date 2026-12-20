@@ -15,15 +15,15 @@ Definitions:
     
 The snippets below come from our project's code. We added or rewrote the comments to better explain what the code does. Lines starting with # are comments. 
 
-### 1. Why clean the data?
+## 1. Why clean the data?
 
 We collected Akkadian-to-English examples from Kaggle, Hugging Face, the Akkademia GitHub project, and a Zenodo record. Each source was written by different organizations and therefore has different conventions. For example, the letter š is sometimes typed as “sz,” and broken parts of a tablet are marked in different ways. But, a model doesn’t recognize these as the same things. **Cleaning** makes these conventions uniform across the datasets.
 
-### 2. Cleaning
+## 2. Cleaning
 
 Every training example is a pair: an Akkadian line (the **source**) and its English translation (the **target**). Our code has one cleaning function for both the source and target text.
 
-### 2.1 The Akkadian side
+## 2.1 The Akkadian side
 
 The function ```normalize_akkadian``` does these jobs:
 
@@ -65,7 +65,7 @@ text = re.sub(r'(<gap>\s*){2,}', '<gap> ', text)        # repeated gaps become o
 text = re.sub(r'\s+', ' ', text).strip()                # many spaces become one
 ```
 
-### 2.2 The English side
+## 2.2 The English side
 
 The English function, ```postprocess_text```, is a fix for translations the model writes, so that they follow one consistent style \[1\]. Specifically, it turns the placeholder ```PN``` into ```<gap>```, gives some trade goods a fixed form (```-tax``` becomes ```šadduātum tax```), writes shekel (a Mesopotamian unit) fractions one way, removes grammar notes such as ```(fem.)``` and ```(?)```, and changes Roman-numeral months to numbers.
 
@@ -75,7 +75,7 @@ Here is an example:
 
 **After:** ``` you brought ½ shekel 15 grains of šadduātum tax and pašallum gold in Month 12 <gap>```
 
-### 3. Filtering
+## 3. Filtering
 
 Filtering decides which examples are worth keeping. Our datasets contain many kinds of text, with some translations being more trustworthy than others. Our code favors business-style texts, such as contracts and administrative records, over myths and war accounts. 
 
@@ -107,7 +107,7 @@ df_keep = df_pool[df_pool['similarity_score'] >= 0.65]                 #
 
 The examples that passed were mixed with a sample of synthetic data (10,000 with gaps, 20,000 without) and shuffled. This mix became the dataset for the first training stage.
 
-### 4. Additional notes
+## 4. Additional notes
 
 Our model, **ByT5**, reads text as raw bytes instead of tokens, so no tokenizing step was needed. Length is measured in **bytes**, and a letter like š takes two. Each example also gets a short instruction at the front, ```translate Akkadian to English:```, and examples missing a source or target text are dropped.
 
